@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/portfolio/_next/static/chunks/3-f8xynt7k94_.js","/portfolio/_next/static/chunks/28uq1zz-xi1ex.js","/portfolio/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"py-8","children":[["$","div",null,{"className":"flex justify-center my-5 lg:py-8","children":["$","div",null,{"className":"flex  items-center","children":[["$","span",null,{"className":"w-24 h-[2px] bg-[#1a1443]"}],["$","span",null,{"className":"bg-[#1a1443] w-fit text-white p-2 px-5 text-2xl rounded-md","children":"All Blog"}],["$","span",null,{"className":"w-24 h-[2px] bg-[#1a1443]"}]]}]}],["$","p",null,{"className":"text-center text-gray-300 text-lg","children":"No blog posts yet. Stay tuned!"}]]}],[["$","script","script-0",{"src":"/portfolio/_next/static/chunks/3mgvt7mqmk7le.js","async":true}]],["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"59KxvJnO5hO3TRlfOY_se"}
+4:null
